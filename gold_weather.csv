@@ -1,0 +1,5 @@
+﻿city,avg_temp,avg_humidity,avg_wind,avg_rain,avg_clouds,avg_score,nb_observations,latitude,longitude,rank,is_best_city,date,recommendation
+Tangier,17.64,52.0,6.17,0.0,0.0,80.0,1,35.7806,-5.8137,1,True,2026-04-30,Excellent
+Dakhla,21.01,68.0,4.63,0.0,88.0,71.01,1,23.6848,-15.958,2,False,2026-04-30,Excellent
+Marrakesh,18.04,72.0,2.05,0.0,50.0,67.52,2,31.6315,-8.0083,3,False,2026-04-30,Bon
+Mogador,16.72,82.0,2.06,0.0,82.0,50.0,1,31.5125,-9.77,4,False,2026-04-30,Bon
